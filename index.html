@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Vika Nuriliah - Pelajar Akuntansi</title>
+    <!-- Memuat Tailwind CSS CDN untuk styling yang cepat dan responsif -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Mengatur font utama menjadi Inter -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fb; /* Latar belakang abu-abu muda */
+            color: #1f2937; /* Warna teks utama */
+        }
+        /* Styling untuk transisi smooth saat scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVIGASI BAR -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <nav class="container mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <a href="#beranda" class="text-2xl font-bold text-teal-600 hover:text-teal-700 transition duration-300">Vika.id</a>
+            <div class="space-x-4 hidden md:flex">
+                <a href="#beranda" class="text-gray-600 hover:text-teal-600 px-3 py-2 rounded-lg transition duration-300">Beranda</a>
+                <a href="#tentang" class="text-gray-600 hover:text-teal-600 px-3 py-2 rounded-lg transition duration-300">Tentang Saya</a>
+                <a href="#keahlian" class="text-gray-600 hover:text-teal-600 px-3 py-2 rounded-lg transition duration-300">Keahlian</a>
+                <a href="#kontak" class="text-gray-600 hover:text-teal-600 px-3 py-2 rounded-lg transition duration-300">Kontak</a>
+            </div>
+            <!-- Tombol Hamburger untuk mobile (sederhana tanpa JS untuk mematuhi single file, biasanya memerlukan JS) -->
+            <button class="md:hidden text-gray-600 hover:text-teal-600 focus:outline-none">
+                <!-- Ikon Hamburger (Inline SVG dari Lucide) -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- SEKSI 1: BERANDA (HERO SECTION) -->
+        <section id="beranda" class="pt-20 pb-28 bg-white min-h-[80vh] flex items-center">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-10">
+                <!-- Konten Teks -->
+                <div class="md:w-1/2 text-center md:text-left">
+                    <p class="text-xl text-teal-600 font-medium mb-3">Halo, saya</p>
+                    <h1 class="text-5xl sm:text-6xl font-extrabold leading-tight text-gray-900 mb-4">
+                        Vika Nuriliah
+                    </h1>
+                    <p class="text-2xl sm:text-3xl font-light text-gray-700 mb-6">
+                        Pelajar Akuntansi yang Siap Belajar dan Berkembang.
+                    </p>
+                    <a href="#kontak" class="inline-block bg-teal-600 hover:bg-teal-700 text-white font-semibold py-3 px-8 rounded-full shadow-lg transform hover:scale-105 transition duration-300 ease-in-out">
+                        Hubungi Saya
+                    </a>
+                </div>
+                <!-- Gambar Profil (Placeholder) -->
+                <div class="md:w-1/3 flex justify-center">
+                    <div class="w-64 h-64 sm:w-80 sm:h-80 bg-gray-200 rounded-full flex items-center justify-center shadow-2xl border-4 border-teal-500 overflow-hidden">
+                        <img src="https://placehold.co/320x320/e0f2f1/134e4a?text=Foto+Profil" alt="Foto Profil Vika Nuriliah" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEKSI 2: TENTANG SAYA & PENDIDIKAN -->
+        <section id="tentang" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center text-gray-800 mb-12">Tentang Saya & Riwayat Pendidikan</h2>
+                
+                <div class="max-w-4xl mx-auto space-y-12">
+                    <!-- Kartu Detail Diri -->
+                    <div class="bg-white p-8 rounded-xl shadow-xl transition duration-300 hover:shadow-2xl border-t-4 border-teal-600">
+                        <h3 class="text-2xl font-semibold text-gray-700 mb-4 flex items-center">
+                            <!-- Ikon Orang -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-check text-teal-600 mr-3"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="m16 21 2-2 4 4"/></svg>
+                            Informasi Pribadi
+                        </h3>
+                        <div class="grid grid-cols-2 gap-y-3">
+                            <p class="font-medium text-gray-600">Nama Lengkap:</p>
+                            <p class="font-semibold text-gray-900">Vika Nuriliah</p>
+                            
+                            <p class="font-medium text-gray-600">Status Saat Ini:</p>
+                            <p class="font-semibold text-gray-900">Pelajar</p>
+                        </div>
+                    </div>
+
+                    <!-- Kartu Pendidikan -->
+                    <div class="bg-white p-8 rounded-xl shadow-xl transition duration-300 hover:shadow-2xl border-t-4 border-teal-600">
+                        <h3 class="text-2xl font-semibold text-gray-700 mb-4 flex items-center">
+                            <!-- Ikon Sekolah -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-school text-teal-600 mr-3"><path d="M22 6V5h-4"/><path d="M12 2v20"/><path d="M12 2L4 5v6c0 4.418 5.43 5.43 7.828 7.828L12 22"/><path d="M12 2L20 5v6c0 4.418-5.43 5.43-7.828 7.828L12 22"/><path d="M18 13.06L12 11L6 13.06"/></svg>
+                            Pendidikan
+                        </h3>
+                        <ul class="space-y-4">
+                            <li class="border-b pb-4 last:border-b-0">
+                                <p class="text-lg font-semibold text-gray-900">SMK Dewi Sartika</p>
+                                <p class="text-teal-600 italic">Jurusan: Akuntansi</p>
+                                <p class="text-sm text-gray-500">Saat ini/Tahun Lulus (Contoh: 2022 - Sekarang)</p>
+                            </li>
+                            <!-- Tambahkan riwayat pendidikan lain jika ada -->
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEKSI 3: KEAHLIAN (SKILLS) -->
+        <section id="keahlian" class="py-20 bg-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center text-gray-800 mb-12">Keahlian Inti Saya</h2>
+                
+                <div class="max-w-5xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- Kartu Keahlian 1: Akuntansi -->
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-lg border-l-4 border-teal-500 hover:shadow-xl transition duration-300">
+                        <div class="flex items-center text-teal-600 mb-3">
+                            <!-- Ikon Buku -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-check mr-2"><path d="M4 19.5V15h2V18"/><path d="M17 19.5V15h2V18"/><path d="M15 19.5V4a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v15.5"/><path d="M15 19.5A2.5 2.5 0 0 1 12.5 22H6a2 2 0 0 1-2-2v-2.5"/><path d="M12 22a2.5 2.5 0 0 1-2.5-2.5V4"/><path d="M18 10l2-2 4 4"/></svg>
+                            <h4 class="text-xl font-semibold">Dasar-Dasar Akuntansi</h4>
+                        </div>
+                        <p class="text-gray-600 text-sm">Pemahaman kuat mengenai siklus akuntansi, jurnal, buku besar, dan penyusunan laporan keuangan sederhana.</p>
+                    </div>
+
+                    <!-- Kartu Keahlian 2: Microsoft Excel -->
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-lg border-l-4 border-teal-500 hover:shadow-xl transition duration-300">
+                        <div class="flex items-center text-teal-600 mb-3">
+                             <!-- Ikon Spreadsheet -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-table mr-2"><path d="M12 3v18"/><path d="M3 10h18"/><path d="M3 17h18"/><path d="M3 3h18a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/></svg>
+                            <h4 class="text-xl font-semibold">Microsoft Excel</h4>
+                        </div>
+                        <p class="text-gray-600 text-sm">Mampu mengoperasikan fungsi dasar (SUM, AVERAGE, IF), membuat tabel, dan menyajikan data dengan grafik.</p>
+                    </div>
+
+                    <!-- Kartu Keahlian 3: Administrasi -->
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-lg border-l-4 border-teal-500 hover:shadow-xl transition duration-300">
+                        <div class="flex items-center text-teal-600 mb-3">
+                            <!-- Ikon Clipboard -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clipboard-check mr-2"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg>
+                            <h4 class="text-xl font-semibold">Administrasi Keuangan</h4>
+                        </div>
+                        <p class="text-gray-600 text-sm">Keterampilan dalam pengarsipan dokumen, input data, dan kegiatan administrasi perkantoran umum.</p>
+                    </div>
+
+                </div>
+                
+                <div class="text-center mt-12">
+                    <p class="text-gray-600 italic">Saya selalu antusias untuk mempelajari perangkat lunak Akuntansi baru dan mengembangkan keahlian teknis.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEKSI 4: KONTAK -->
+        <section id="kontak" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-2xl">
+                <h2 class="text-4xl font-bold text-center text-gray-800 mb-12">Hubungi Saya</h2>
+                
+                <div class="bg-white p-8 rounded-xl shadow-2xl border-t-8 border-teal-600">
+                    <p class="text-lg text-gray-700 text-center mb-6">
+                        Tertarik untuk berdiskusi lebih lanjut tentang proyek atau kesempatan magang?
+                        Silakan kirim pesan kepada saya.
+                    </p>
+
+                    <!-- Form Kontak (Placeholder - Akan berjalan statis di lingkungan ini) -->
+                    <form action="#" method="POST" class="space-y-4">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700">Nama</label>
+                            <input type="text" id="name" name="name" class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-teal-500 focus:border-teal-500" placeholder="Nama Anda" required>
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700">Email</label>
+                            <input type="email" id="email" name="email" class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-teal-500 focus:border-teal-500" placeholder="email@contoh.com" required>
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700">Pesan</label>
+                            <textarea id="message" name="message" rows="4" class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-teal-500 focus:border-teal-500" placeholder="Tulis pesan Anda di sini..." required></textarea>
+                        </div>
+                        <div class="pt-4">
+                            <button type="submit" class="w-full bg-teal-600 hover:bg-teal-700 text-white font-semibold py-3 rounded-lg shadow-md transition duration-300 transform hover:scale-[1.01]">
+                                Kirim Pesan
+                            </button>
+                        </div>
+                        <!-- Pesan Sukses/Info (Visible on submit in a real app) -->
+                        <p id="info-message" class="text-center text-sm text-gray-500 mt-4">
+                            (Fitur kirim pesan memerlukan konfigurasi *backend*.)
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2025 Vika Nuriliah. Dibuat dengan semangat oleh seorang pelajar.</p>
+            <div class="mt-3 space-x-4 text-sm">
+                <a href="#beranda" class="hover:text-teal-400">Kembali ke Atas</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // JS untuk menangani pengiriman formulir sederhana (prevent default)
+        document.addEventListener('DOMContentLoaded', () => {
+            const form = document.querySelector('#kontak form');
+            const infoMessage = document.getElementById('info-message');
+
+            form.addEventListener('submit', (e) => {
+                e.preventDefault(); // Mencegah pengiriman formulir standar
+
+                // Simulasi pengiriman data
+                form.reset();
+                infoMessage.textContent = 'Terima kasih, pesan Anda telah terkirim! (Simulasi)';
+                infoMessage.classList.remove('text-gray-500');
+                infoMessage.classList.add('text-teal-400', 'font-bold');
+
+                // Reset pesan setelah beberapa detik
+                setTimeout(() => {
+                    infoMessage.textContent = '(Fitur kirim pesan memerlukan konfigurasi backend.)';
+                    infoMessage.classList.remove('text-teal-400', 'font-bold');
+                    infoMessage.classList.add('text-gray-500');
+                }, 5000);
+            });
+        });
+    </script>
+
+</body>
+</html>
